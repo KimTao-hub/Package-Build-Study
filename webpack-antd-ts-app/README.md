@@ -6,31 +6,31 @@
 - 确保配置文件能够正确处理TypeScript文件的编译、React组件的解析、Ant Design的按需加载、CSS Modules、SCSS Module的作用域隔离以及各类静态资源的处理。
 
 ## 2. 过程
-2.1 代码分割
+##### 2.1 代码分割
 - 使用 splitChunks 配置，将第三方库、公共代码和Ant Design单独打包
 - 生成不同的chunk文件，提高缓存利用率
-2.2  Tree Shaking
+##### 2.2  Tree Shaking
 - 配置 babel-loader 的 import 插件，实现 Ant Design 的按需加载
 - 生产环境下自动启用 Tree Shaking
-2.3  图片资源压缩
+##### 2.3  图片资源压缩
 - 使用 webpack5 的 asset 模块类型，自动处理图片资源
 - 小图片自动转换为 base64 编码，减少 HTTP 请求
-2.4 CSS提取与压缩
+##### 2.4 CSS提取与压缩
 - 生产环境使用 MiniCssExtractPlugin 提取 CSS 到单独文件
 - 使用 CssMinimizerPlugin 压缩 CSS
-2.5 JS代码压缩
+##### 2.5 JS代码压缩
 - 使用 TerserWebpackPlugin 压缩 JavaScript 代码
 - 移除 console 和 debugger 语句，减小打包体积
-2.6 缓存策略配置
+##### 2.6 缓存策略配置
 - 使用 contenthash 命名文件，确保文件内容变化时才更新缓存
 - 配置 runtimeChunk，避免因模块依赖变化导致缓存失效
-2.7 构建速度优化
+##### 2.7 构建速度优化
 - 开发环境禁用代码分割和压缩，提高构建速度
 - 使用 webpack-merge 合并配置，减少重复代码
-2.8 source map合理配置
+##### 2.8 source map合理配置
 - 开发环境使用 cheap-module-source-map，提供较快的构建速度和较好的调试体验
 - 生产环境使用 source-map，提供完整的源代码映射，便于调试
-2.9 其他特性
+##### 2.9 其他特性
 - 支持 TypeScript 文件的编译
 - 支持 React 组件的解析
 - 支持 Ant Design 的按需加载
