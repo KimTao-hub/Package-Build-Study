@@ -1,0 +1,59 @@
+{
+  "name": "react-typescript-antd-project",
+  "version": "1.0.0",
+  "description": "React + TypeScript + Ant Design + CSS Modules + esbuild project",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "build": "node esbuild.config.js",
+    "build:prod": "cross-env NODE_ENV=production node esbuild.config.js",
+    "build:watch": "node esbuild.config.js --watch",
+    "preview": "http-server dist -p 4173 -o -c-1",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "dependencies": {
+    "antd": "^5.12.8",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@esbuild-plugins/node-modules-polyfill": "^0.2.2",
+    "@types/node": "^20.11.5",
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "@typescript-eslint/eslint-plugin": "^6.19.1",
+    "@typescript-eslint/parser": "^6.19.1",
+    "chokidar": "^5.0.0",
+    "cross-env": "^10.1.0",
+    "esbuild": "^0.27.2",
+    "esbuild-plugin-clean": "^1.0.1",
+    "esbuild-plugin-copy": "^2.1.1",
+    "esbuild-plugin-css-modules": "^0.3.0",
+    "esbuild-plugin-postcss": "^0.3.0",
+    "esbuild-sass-plugin": "^3.6.0",
+    "eslint": "^8.56.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "http-server": "^14.1.1",
+    "less": "^4.2.0",
+    "postcss": "^8.4.33",
+    "postcss-preset-env": "^9.3.0",
+    "rollup-plugin-visualizer": "^5.12.0",
+    "sass": "^1.97.3",
+    "typescript": "^5.3.3"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
